@@ -59,3 +59,36 @@
 ---
 
 ⭐ 再次感谢阅读！如果这份教程对你有帮助，别忘了点一下页面右上角的 **Star** 支持一下！
+---
+## 🎨 广告时间：星月工作室
+在用 AI 工作之余，想放松一下吗？不妨来看看我们 **星月工作室**！
+- **官方推特**：[ReverseRain1999](https://x.com/ReverseRain1999)
+- **Pixiv 主页**：[点击访问 P 站主页](https://www.pixiv.net/users/17128645)
+- **禁漫搜索**：也可以在禁漫搜索 **“星月”** 或 **“Bro3”** — [禁漫天堂](https://18comic.vip/search/photos?main_tag=0&search_query=Bro3%40Projekt-%E6%98%9F%E6%9C%88)
+
+### 部分作品展示
+
+**01-FGO妲己姐妹**
+<p align="left">
+  <img src="https://raw.githubusercontent.com/cos90csgo/Gemini-Student-Guide/refs/heads/main/Images/01-FGO%E5%A6%B2%E5%B7%B1%E5%A7%90%E5%A6%B9.jpg" width="720" />
+</p>
+
+**02-FGO摩根&阿尔托莉雅**
+<p align="left">
+  <img src="https://raw.githubusercontent.com/cos90csgo/Gemini-Student-Guide/refs/heads/main/Images/02-FGO%E6%91%A9%E6%A0%B9%26%E9%98%BF%E5%B0%94%E6%89%98%E8%8E%89%E9%9B%85.jpg" width="720" />
+</p>
+
+**03-崩坏3爱莉希雅**
+<p align="left">
+  <img src="https://raw.githubusercontent.com/cos90csgo/Gemini-Student-Guide/refs/heads/main/Images/03-%E5%B4%A9%E5%9D%8F3%E7%88%B1%E8%8E%89%E5%B8%8C%E9%9B%85.jpg" width="720" />
+</p>
+
+**04-少女前线2妮基塔**
+<p align="left">
+  <img src="https://raw.githubusercontent.com/cos90csgo/Gemini-Student-Guide/refs/heads/main/Images/04-%E5%B0%91%E5%A5%B3%E5%89%8D%E7%BA%BF2%E5%A6%AE%E5%9F%BA%E5%A1%94.jpg" width="720" />
+</p>
+
+**05-明日方舟 鞭刃一家**
+<p align="left">
+  <img src="https://raw.githubusercontent.com/cos90csgo/Gemini-Student-Guide/refs/heads/main/Images/05-%E6%98%8E%E6%97%A5%E6%96%B9%E8%88%9F%20%E9%9E%AD%E5%88%83%E4%B8%80%E5%AE%B6.jpg" width="720" />
+</p>
